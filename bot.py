@@ -10,7 +10,7 @@ from telegram.ext import (
     filters
 )
 
-TOKEN = "YOUR_NEW_BOT_TOKEN"
+TOKEN = "9048662977:AAGIDR1iCpEz0C9dVE8Qu1x8GOfCY03h82c"
 
 app = Application.builder().token(TOKEN).build()
 

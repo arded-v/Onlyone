@@ -12,7 +12,7 @@ from telegram.ext import (
 TOKEN = "9048662977:AAGIDR1iCpEz0C9dVE8Qu1x8GOfCY03h82c"
 
 # آیدی کانال یا آیدی عددی آن
-CHANNEL_ID = "@Withoutcapbot"
+CHANNEL_ID = "-1006075081744"
 
 app = Application.builder().token(TOKEN).build()
 
